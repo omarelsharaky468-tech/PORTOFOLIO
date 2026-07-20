@@ -1,0 +1,81 @@
+.root{
+    --main-blue: #3a6cfa;
+}
+header {
+    background-color: #f0f0f0;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+    z-index: 999;
+}
+
+.logo {
+    text-decoration: none;
+    color: #3a6cf4;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #3a6cf4;
+    font-weight: 500;
+    font-size: 1.1em;
+    padding-left: 30px;
+}
+
+.navigation a:hover {
+    color: #601cfc;
+}
+.title {
+    display: flex;
+    justify-content: center;
+    font-weight: 800;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    color: var(--main-blue);
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background-color: #fff;
+    width: 21.25em;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    box-shadow: 0 5px 25px black;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card .icon {
+    color: var(--main-blue);
+    font-size: 8em;
+    text-align: center;
+}
+.main{
+    background-image: url(pngtree-desk-bound-coder-programming-on-desktop-computer-monitor-in-3d-rendering-image_3854487.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.h2{
+    color: #3a6cf4;
+}
+.h3{
+    color: #0b39b7;
+}
+#b1{
+  background-color: #601cfc;
+}
